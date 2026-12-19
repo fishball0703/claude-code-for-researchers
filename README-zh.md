@@ -167,7 +167,7 @@ npm run dev   # http://localhost:3000
 愿意往下读一层的，每个机制都配了 30 到 800 行的 Python 最小复刻，放在 `agents/` 下，跟场景对照着读：
 
 ```sh
-git clone https://github.com/Lambenthan/claude-code-for-researchers
+git clone https://github.com/fishball0703/claude-code-for-researchers
 cd claude-code-for-researchers
 pip install -r requirements.txt
 cp .env.example .env   # 编辑 .env 填 ANTHROPIC_API_KEY

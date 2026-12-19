@@ -167,7 +167,7 @@ npm run dev   # http://localhost:3000
 If you want to read the underlying Python re-implementations of each mechanism — 30 to 800 lines each, side-by-side with the scenarios — they live under `agents/`:
 
 ```sh
-git clone https://github.com/Lambenthan/claude-code-for-researchers
+git clone https://github.com/fishball0703/claude-code-for-researchers
 cd claude-code-for-researchers
 pip install -r requirements.txt
 cp .env.example .env   # Edit .env with your ANTHROPIC_API_KEY
